@@ -1,0 +1,303 @@
+8th dec 2026
+
+6)
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    int n = sc.nextInt();
+	    if((n>=0) && (n<=9)){
+	        System.out.println("single digit");
+	    }
+	    else if((n>=10) && (n<=99)){
+	        System.out.println("Double digit");
+	        
+	    }
+	    else if((n>=100) && (n<=999)){
+	        System.out.println("triple digit");
+	    }
+	    else if((n>=1000) && (n<=9999)){
+	        System.out.println("four digit");
+	        
+	    }
+	    else{
+	        System.out.println("Out of bound");
+	    }
+	}
+}
+
+
+
+7)
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a Character:");
+	    char ch = sc.next().charAt(0);
+	    int a = ch;
+	    System.out.println(ch + " Ascii is :" +a);
+	}
+}
+
+
+
+8)
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a Character:");
+	    char ch = sc.next().charAt(0);
+	    int a = ch;
+	    if((a>=97) && (a<=122)){
+	    System.out.println("character");
+	    }
+	    else if(a==32){
+	    System.out.println("Space bar");
+	    }
+	    else if((a>=48) && (a<=57)){
+	    System.out.println("numbers");
+	    }
+	    else if(((a>=33) && (a<=47)) ||( (a>=58) && (a<=64))|| ((a>=91) && (a<=96)) || ((a>=123) && (a<=126)) ){
+	    System.out.println("Symbol");
+	    }
+	    else {
+	    System.out.println("invalid");
+	    }
+	}
+}
+
+
+9)
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a Character:");
+	    char ch = sc.next().charAt(0);//to get a char from a string
+	    switch(ch){
+	        case'a':
+	        case'e':
+	        case'i':        
+	        case'o':    
+	        case'u':
+	        case'A':    
+	        case'E':    
+	        case'I':    
+	        case'O':    
+	        case'U':   
+	        System.out.println(ch+"is vowel");
+	        break;
+	    }        
+	}
+}
+
+
+
+10)
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a Month:");
+	    String s = sc.next();//to get a word
+	    switch(s){
+	        case"Jan" , "feb" , "Dec":
+	            System.out.println("Winter");
+	            break;
+	        case"Mar","Apr","May":
+	            System.out.println("Summer");
+	            break;
+	        case"Jun","jul" ,"Aug":
+	            System.out.println("Autumn");
+	            break;
+	        case"sep","Nov","Oct":
+	            System.out.println("Spring");
+	            break;
+	    }        
+	}
+}
+
+
+
+
+11)
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a :");
+	    int a = sc.nextInt();// to scan numeric
+	    System.out.println("Enter b:");
+	    int b = sc.nextInt();
+	    String ans = a>b?"a is big":"b is big";
+	    System.out.println("Answer: " +ans);
+	}
+}
+
+12)
+
+mport java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a :");
+	    int a = sc.nextInt();// to scan numeric
+	    System.out.println("Enter b:");
+	    int b = sc.nextInt();
+	    System.out.println("Enter c:");
+	    int c = sc.nextInt();
+	    String ans = a>b?a>c?"a is big":"c is big":b>c?"b is big":"c is big";
+	    System.out.println("Answer: " +ans);
+	}
+}
+
+13)import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a :");
+	    int a = sc.nextInt();// to scan numeric
+	    for(int i = 1;i<=a;i++){
+	    System.out.print(i+",");
+	    }
+	}
+} 
+                OR
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a :");
+	    int a = sc.nextInt();// to scan numeric
+	    int i = 1;
+	    for(;i<=a;i++){
+	    System.out.print(i+",");
+	    }
+	}
+} 
+                     OR
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a :");
+	    int a = sc.nextInt();// to scan numeric
+	    int i = 1;
+	    for(;i<=a;){
+	    System.out.print(i+",");
+	    i++;
+	    }
+	}
+} 
+                  OR
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter a :");
+	    int a = sc.nextInt();// to scan numeric
+	    int i = 0;
+	    for(;i++<a;){
+	    System.out.print(i+",");
+	    
+	    }
+	}
+} 
+
+14)
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter No:");
+	    int a = sc.nextInt();// to scan numeric
+	    System.out.println("Enter Table:");
+	    int t = sc.nextInt();
+	    for(int i=0;i<=a;i++){
+	        System.out.println(i+ "*" +t+"=" +(t*i));
+	    }
+	}
+} 
+
+
+
+
+15)import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter No:");
+	    int a = sc.nextInt();// to scan numeric
+	    int fact = 1;
+	    for(int i=1;i<=a;i++){
+	        fact*=i;
+	    }
+	        System.out.println("Factorial is:" +fact);
+	    
+	}
+} 
+
+
+
+
+16)import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    System.out.println("Enter No:");
+	    int n = sc.nextInt();// to scan numeric
+	    int sum= 0,a,m;
+	    m=n;
+	    while(n>=1){
+	        a=n%10;//digit
+	        sum = sum+(a*a*a);
+	        n = n/10;
+	    }
+	    if(sum ==m)
+	    
+	    System.out.println("Amstrong number" );
+	    else
+	    System.out.print("not Amstrong Number");
+	}
+} 
+
+
+
+
+17)
+
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+	    int max = Integer.MAX_VALUE;
+	    int min=Integer.MIN_VALUE;
+	    System.out.println("Range upper limit:" +max);
+	    System.out.println("Range lower limit:" +min);
+	}
+}
